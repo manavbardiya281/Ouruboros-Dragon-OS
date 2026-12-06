@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project Ouroboros
 ## Self-Optimizing, Self-Defending Multi-Timeline System Engine
 
@@ -171,3 +172,6 @@ Interactive API docs: **http://localhost:8000/docs**
 3. **All AI inference is local** — no API keys required
 4. The Learning Agent's accuracy coefficient genuinely updates with each remediation feedback loop
 5. IsolationForest is **trained on live telemetry data** — it learns what "normal" looks like and flags deviations
+=======
+# Ouruboros-Dragon-OS
+>>>>>>> e8732404224b8831f8a5380d2a055b00ceb76ccf
